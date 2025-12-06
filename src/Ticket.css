@@ -1,0 +1,10 @@
+.Ticket{
+    border: 2px dashed black;
+    border-radius: 5px;
+    font-weight: bolder;
+    background-color: rgb(155, 122, 81);
+    color: black;
+    width: 72px;
+    margin-right: auto;
+    margin-left: auto;
+}
